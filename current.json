@@ -1,6 +1,6 @@
 {
   "projectName": "AI Resume Analyzer",
-  "projectTitle":"-Full stack resume analyzer platform",
+  "projectTitle":"Full stack resume analyzer platform",
   "status": "In Progress",
   "repo": "ai-resume-analyzer",
   "tech": ["React", "Node", "MongoDB"],
